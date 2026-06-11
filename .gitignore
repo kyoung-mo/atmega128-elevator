@@ -1,0 +1,15 @@
+# AVR build artifacts
+*.o
+*.elf
+*.hex
+*.map
+*.lst
+
+# IDE
+*.atsln
+*.cproj
+Debug/
+Release/
+
+# work instruction file
+CLAUDE.md
